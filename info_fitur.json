@@ -1,0 +1,154 @@
+{
+  "urutan_kolom": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "kolom_angka": {
+    "Administrative": {
+      "min": 0.0,
+      "max": 27.0,
+      "median": 1.0
+    },
+    "Administrative_Duration": {
+      "min": 0.0,
+      "max": 3398.75,
+      "median": 9.0
+    },
+    "Informational": {
+      "min": 0.0,
+      "max": 24.0,
+      "median": 0.0
+    },
+    "Informational_Duration": {
+      "min": 0.0,
+      "max": 2549.375,
+      "median": 0.0
+    },
+    "ProductRelated": {
+      "min": 0.0,
+      "max": 705.0,
+      "median": 18.0
+    },
+    "ProductRelated_Duration": {
+      "min": 0.0,
+      "max": 63973.52223,
+      "median": 608.9428571
+    },
+    "BounceRates": {
+      "min": 0.0,
+      "max": 0.2,
+      "median": 0.002898551
+    },
+    "ExitRates": {
+      "min": 0.0,
+      "max": 0.2,
+      "median": 0.025
+    },
+    "PageValues": {
+      "min": 0.0,
+      "max": 361.7637419,
+      "median": 0.0
+    },
+    "SpecialDay": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    }
+  },
+  "kolom_kategori": {
+    "Month": [
+      "Aug",
+      "Dec",
+      "Feb",
+      "Jul",
+      "June",
+      "Mar",
+      "May",
+      "Nov",
+      "Oct",
+      "Sep"
+    ],
+    "OperatingSystems": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "Browser": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "Region": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "TrafficType": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "VisitorType": [
+      "New_Visitor",
+      "Other",
+      "Returning_Visitor"
+    ],
+    "Weekend": [
+      "False",
+      "True"
+    ]
+  }
+}
